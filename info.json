@@ -1,0 +1,9 @@
+{
+  "name": "CaramelldansenOmegalabs",
+  "version": "1.0.0",
+  "title": "CaramelldansenOmegalabs",
+  "author": "nihilistzsche",
+  "factorio_version": "2.0",
+  "dependencies": ["base >= 2.0", "space-age >=2.0", "Nexus"],
+  "description": "Turns your Omega Labs from Nexus Extended Promethium Endgame into a Rave with a touch of Caramelldansen"
+}
